@@ -35,7 +35,7 @@ namespace Laba4zad3
 
             //StreamWriter file_out = new StreamWriter("out.txt");
 
-            string file_path = "C:\\Users\\pavel\\Desktop\\labi proga 2 semak\\Labi\\Laba4\\bin\\Debug\\net8.0";
+            string file_path = Path.Combine(AppContext.BaseDirectory, "out.txt");
             FileStream file_out = File.Open(file_path, FileMode.OpenOrCreate);
 
             //file_out.Write("qq");
